@@ -1,0 +1,18 @@
+import UIKit
+
+class Scholar {
+    var grade = 10
+    let studying = "Swift"
+    var name = ""
+    
+    init(scholarName: String) {
+        name = scholarName
+    }
+}
+
+var newScholar = Scholar(scholarName: "Viola")
+print(newScholar.name)
+
+var newScholar1 = Scholar(scholarName: "Sarah")
+
+
